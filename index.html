@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon site</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <!--Pour inclure CSS-->
+    <style>@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');</style>
+</head>
+<body>
+    
+    <h1>
+        Site test 
+    </h1>
+    
+    <div class="bouton_test">
+        <button id="signButton">Es-tu mineur ou majeur ? 
+        </button>
+        <pre id="log"></pre>
+    </div>
+    
+    <hr> <!--Rajoute un trait horizontal-->
+    
+    <div class="header">
+        <div class="WCA">
+            Profil WCA :    <a href="https://www.worldcubeassociation.org/persons/2018BURG13"><img src="./images/WCA Logo.png" width="50" height="50" style="vertical-align: middle;"></a>
+            <!--Texte puis image cliquable avec un lien-->
+        </div>
+        <button onclick="location.href='https://google.com'" type="button">Je suis perdu</button>
+        <!--Boutton cliquable avec un lien-->
+    </div>
+
+    <div class="album">
+        <img src="images/Currents.jpg" width="150" height="150">
+        <figcaption>Masterclass cet album</figcaption>
+        <!--Image avec caption-->
+    </div>
+
+    <br> <!--break : saute une ligne-->
+    <br>
+    
+    <div class="multiplication">
+        <button id="x" onclick="mutliply">Test mutliplication</button>
+    </div>
+
+<script src="./main.js"></script>
+<!--Pour inclure JS-->
+</body>
+</html>
